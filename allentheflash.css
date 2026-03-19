@@ -1,0 +1,799 @@
+* {
+     margin: 0;
+     padding: 0;
+    scroll-behavior: smooth;
+}
+
+
+body{
+    margin: 0;
+        padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(100, 6, 6);
+    
+}
+
+.navbar{
+display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    position: fixed;
+    align-items: center;
+    z-index: 1000;
+    border-radius: 50px;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    padding-right: 20px;
+}
+
+.navbar a {
+    font-size: 18px;
+    color:white;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 0px;
+    transition: .3s;
+}
+
+.scroll-button {
+    padding: 10px 20px;
+    background-color: rgb(100, 6, 6); /* Flash rood */
+    color: white;
+    text-decoration: none;
+    border-radius: 55px;
+    align-items: center;
+    font-family: Impact, sans-serif;
+    transition: background 0.3s ease;
+}
+
+.scroll-button:hover {
+    background-color: rgb(242, 198, 73); /* Flash goud */
+    color: black;
+}
+header{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height: 30px;
+    padding: 20px 10%;
+    background-color: #4e0000;
+    justify-content:center;
+    display: flex;
+    align-items: center;
+    z-index: 100;
+}
+
+.navbar img{
+height: 50px;
+width: 50px;
+border-radius: 210px;
+position: relative;
+right: 250px;
+
+}
+.flashintro{
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin: 0 auto;
+    width: auto;
+    max-height: 100vh;
+}
+
+
+.intro{
+    background-image: url("https://i.pinimg.com/736x/5a/78/c8/5a78c8f8f455121144be5f0cff2d4201.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+
+
+}
+
+/* eerste sectie */
+.meettheflash{
+    background-color: #EEE8DF;
+    backdrop-filter: blur(10px);
+    margin: 0 auto;
+    width: auto;
+    height: auto;
+    min-height: auto;
+}
+
+h1{
+    color: white;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    margin: 0;
+}
+
+
+.titlemeet h1
+{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+ 
+}
+
+.meettheflashtext img
+{
+    border-radius: 20px;
+    width: 24rem;
+}
+
+.meettheflash p{
+
+    color: rgb(0, 0, 0);
+    font-size: 23.3px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+.meettheflashtext p{
+   position: relative;
+ flex-wrap: wrap;
+   align-items: flex-start;
+   gap: 20px;
+   text-align: justify;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.light-line{
+
+    height: 50px;
+    background-color: rgb(94, 14, 1);
+    position: relative;
+    border-top: 2px solid rgb(244, 198, 73);
+    border-bottom: 2px solid rgb(244, 198, 73);
+    box-sizing: border-box;
+    overflow: hidden;
+    width: 100%;
+
+}
+
+@keyframes scrollWrapper  {
+        0% {
+            transform: translateX(-100%);
+        }
+        100% {
+            transform: translateX(100%);
+        }
+    }
+
+
+.scroll-wrapper{
+    display: flex;
+    width: max-content;
+    animation: scrollWrapper 20s linear infinite;
+}
+
+
+.scroll-wrapper span{
+    white-space: nowrap;
+    padding-right: 50px;
+    animation: scrollText 35s linear infinite;
+    font-size: 18px;
+    white-space: nowrap;
+    margin-top: 10px;
+    color: rgb(242, 198, 73);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 0 0 5px rgb(189, 136, 31), 0 0 10px rgb(242, 198, 73), 0 0 15px rgb(242, 198, 73);
+    display: inline-block;
+}
+
+.meettheflashtext div{
+margin: auto;
+width: 100%;
+padding: 30px;
+max-width: 590px;
+    
+}
+
+.flash{
+
+    display: flex;
+    align-items: center;
+}
+
+.quote blockquote{
+    color: rgb(204, 160, 27);
+    font-size: 20px;
+    font-family:fantasy;
+    font-weight: 600;
+    text-align: center;
+
+}   
+
+/* tweede sectie */
+.whatmakeshimtheflash{
+    background-color: #FAF0CA;
+    display: grid;
+    gap: 20px; 
+    padding: 20px;
+}
+
+.titlewhat h1{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    grid-column: 1 / -1; /* Zorgt dat de titel over de hele breedte staat */
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+.titlewhat, .titlemeet {
+    grid-column: 1 / -1; 
+    text-align: center;
+}
+
+.whatmakeshimtheflashtext p{
+   position: relative;
+   flex-wrap: wrap;
+   align-items: flex-start;
+   gap: 20px;
+   font-size: 20px;
+   text-align: justify;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.whatmakeshimtheflashtext div{
+margin: auto;
+width: 100%;
+padding: 30px;
+
+    
+}
+
+.quote2 {
+    color: rgb(121, 14, 12);
+    font-size: 30px;
+    font-family:fantasy;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-weight: 600;
+    text-align: justify;
+    margin: 20px 165px -60px;}
+
+.whatmakesflash1{   
+
+ 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 4rem 10rem;
+    gap: 40px;
+    grid-column: 1 / -1;
+    align-items: center;
+    font-size: 20px;
+
+
+ }
+
+.whatmakesflash2 {
+    display: flex;
+    grid-template-columns: 2fr 2fr;
+    grid-column: 1 / -1;
+    gap: 40px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem 10rem;
+    text-align: justify;
+    flex-direction: row-reverse;
+    align-items: center;
+
+}
+
+.whatmakesflash2 p {
+    display: grid;
+    grid-template-columns: 2fr -1fr;
+    grid-column: 1 / -1;
+    gap: 40px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    flex-direction: row-reverse;
+    align-items: center;
+
+}
+
+.divider{
+    height: 1px;
+    background-color: rgb(0, 0, 0);
+    width: 90%;
+    margin: 0 auto;
+  
+}
+
+
+.divider2{
+    height: 1px;
+    background-color: rgb(0, 0, 0);
+    width: 90%;
+    margin: 0 auto;
+  
+}
+
+
+.whatmakesflash3 {  
+    display: flex;
+    grid-template-columns: 2fr 2fr;
+    grid-column: 1 / -1;
+    max-width: 625px;
+    padding: 0rem 10rem;
+    text-align: justify;
+    align-items: center;
+
+}
+
+
+
+.whatmakesflash4 {
+    display: flex;
+    grid-template-columns: 2fr 2fr;
+    grid-column: 1 / -1;
+    gap: 40px;
+    text-align: justify;
+    flex-direction: row-reverse;
+    align-items: center;
+
+}
+
+
+.whatmakesflash3 p{
+
+    display: grid;
+    grid-template-columns: 7fr 1fr;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    max-width: 700px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 20px;
+
+
+}
+
+.whatmakesflash4 p{
+
+    display: grid;
+    grid-template-columns: 2fr 0.5fr;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    max-width: 650px;
+    padding: 0rem 1rem;
+    margin-bottom: 1rem;
+    margin-top: -10rem;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 20px;
+
+
+} 
+
+.whatmakesflash1 img
+{
+    position: static; 
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+
+.whatmakesflash2 .captured
+{
+    border-radius: 10px;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 34rem;
+    height: 23rem;
+} 
+
+/* derde sectie */
+.flashpowers{
+    background-color: rgb(251, 199, 95);
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px; 
+    padding: 50px;
+    align-items: start;
+}
+
+.flashpowers h1{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    grid-column: 1 / -1; /* Zorgt dat de titel over de hele breedte staat */
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+.divider3{
+    height: 0.5px;
+    background-color: rgb(0, 0, 0);
+    width: 90%;
+    margin: 0 auto;
+    grid-column: 1 / -1;
+  
+}
+
+.quote3 {
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-family:fantasy;
+    grid-column: 1 / -1;
+    font-weight: 600;
+    text-align: center;
+   }
+    
+  .divider4{
+    height: 0.5px;
+    background-color: rgb(0, 0, 0);
+    width: 90%;
+    grid-column: 1 / -1;
+    margin: 0px auto;
+  
+}
+
+.flashpowers1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    font-size: 20px;
+
+}
+
+.flashpowers2 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    gap: 40px;
+    font-size: 20px;
+      line-height: 1.3;
+
+}
+
+.flashpowers3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    gap: 40px;
+    align-items: center;
+    font-size: 15px;
+
+}
+
+.flashpowers1 p{
+
+    gap: 40px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    line-height: 1.33;
+}
+.flashpowers3 p{
+    gap: 40px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+      line-height: 1.28;
+}
+
+.flashpowers img{
+  border-radius: 10px;
+    width: 100%;
+    height: 80%;
+    max-height: 465px;
+    max-width: 780px;
+    display: block;
+    margin: 0 auto 20px auto;}
+
+
+/* vierde sectie */
+
+.flashenemies{
+    background-color: #EEE8DF;
+    gap: 20px; 
+    padding: 50px;
+    align-items: start;
+}
+
+.flashweaknesses {
+    background-color: #ffffff;
+    display: grid;
+    /* Maakt 3 kolommen die even breed zijn */
+    grid-template-columns: repeat(2, 1fr); 
+    /* Maakt rijen van minimaal 250px hoog */
+    grid-template-rows: auto repeat(2, minmax(250px, auto)); 
+    gap: 20px;
+    padding: 80px 10%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.weakness-card {
+    background: rgb(251, 199, 95);
+    border: 2px solid black;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.flashweaknesses h1 {
+    grid-column: 1 / -1;
+    color: black;
+    font-family: Impact, sans-serif;
+    font-size: 50px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+
+.text-main {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+
+.photo-long {
+    grid-row: span 2; 
+    padding: 0;
+    overflow: hidden;
+}
+
+.text-small {
+    grid-column: span 1;
+}
+
+.photo-wide {
+    grid-column: span 1; 
+    padding: 0;
+    overflow: hidden;
+}
+
+.text-end {
+    grid-column: span 1;
+}
+
+
+.weakness-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.category-weakness {
+    font-family: Impact, sans-serif;
+    font-size: 12px;
+    color: #4e0000;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.weakness-title {
+    font-family: Impact, sans-serif;
+    margin: 10px 0;
+    font-size: 24px;
+}
+
+.weakness-card p {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    line-height: 1.5;
+    font-size: 16px;
+
+}
+
+.flashenemies h1{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    grid-column: 1 / -1; 
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+
+.gallerij-container{
+gap: 20px;
+width: 100%;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+}
+
+
+.card {
+    border: 2px solid black;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(73, 1, 1, 0.2); 
+}
+
+.category{
+ font-family: Impact, sans-serif; 
+font-size: 15px;
+text-transform: uppercase;
+margin-bottom: 10px;
+}
+
+
+.gallerij-container img{
+
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.enemy-name {
+    font-family: Impact, sans-serif; 
+    font-size: 20px;
+    margin: 15px 0 10px 0; 
+    color: #000;
+    text-transform: uppercase;
+}
+
+
+.summary {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+    color: #262626; 
+    text-align: justify; }
+
+
+
+
+.flashallies{
+   background-color: #dfe7ee;
+    gap: 20px; 
+    padding: 50px;
+    align-items: start;
+}
+
+.flashallies h1{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    grid-column: 1 / -1; /* Zorgt dat de titel over de hele breedte staat */
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+
+.gallerij-container-2{
+gap: 20px;
+width: 100%;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+}
+
+
+.card {
+    border: 2px solid black;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(73, 1, 1, 0.2); 
+}
+
+.category-name{
+ font-family: Impact, sans-serif; 
+font-size: 15px;
+text-transform: uppercase;
+margin-bottom: 10px;
+}
+
+
+.gallerij-container-2 img{
+
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.ally-name {
+    font-family: Impact, sans-serif; 
+    font-size: 20px;
+    margin: 15px 0 10px 0; 
+    color: #000;
+    text-transform: uppercase;
+}
+
+
+.summary {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+    color: #262626; 
+    text-align: justify; }
+
+.flashcomplishments {
+    background-color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.flashcomplishments h1 {
+    color: black;
+    font-size: 50px;
+    font-family: Impact, sans-serif;
+    margin-bottom: 60px;
+}
+
+
+.acc-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+
+}
+
+.acc-card {
+    width: 260px;
+    padding: 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+    transform: rotate(-2deg);
+}
+
+.acc-card:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.acc-card.light {
+    background-color: rgb(255, 237, 169);
+    color: black;
+}
+
+.acc-card.dark {
+    background-color: rgb(130, 2, 2);
+    color: white;
+}
+
+.acc-card h3 {
+    font-family: Impact, sans-serif;
+    margin-bottom: 10px;
+}
+
+.acc-card p {
+    font-family: Cambria, serif;
+    font-size: 16px;
+    line-height: 1.4;
+}
